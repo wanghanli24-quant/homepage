@@ -1,0 +1,496 @@
+ <!DOCTYPE html>
+  <html lang="zh-CN">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>王瀚笠 · 简历</title>
+  <meta name="description" content="王瀚笠 — 复旦大学金融专业硕士，金融与电气工程复合背景">
+  <!-- 阻止搜索引擎收录（如需公开可删掉这两行） -->
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    :root{
+      --bg:#fbfaf8;
+      --page:#ffffff;
+      --ink:#1a1d21;
+      --ink-2:#3d434b;
+      --muted:#7b828c;
+      --rule:#e6e3de;
+      --accent:#1f4e79;
+      --accent-soft:#eef3f8;
+      --tag-bg:#f2f0ec;
+      --shadow:0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(0,0,0,.05);
+    }
+    @media (prefers-color-scheme: dark){
+      :root{
+        --bg:#111316;
+        --page:#181b1f;
+        --ink:#f2f3f5;
+        --ink-2:#c3c8d0;
+        --muted:#878e99;
+        --rule:#2a2f36;
+        --accent:#7fb0dd;
+        --accent-soft:#1c2632;
+        --tag-bg:#22262c;
+        --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
+      }
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+
+    body{
+      background:var(--bg);
+      color:var(--ink);
+      font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",
+                  system-ui,-apple-system,"Segoe UI",sans-serif;
+      font-size:15px;
+      line-height:1.72;
+      -webkit-font-smoothing:antialiased;
+      padding:40px 20px 80px;
+    }
+
+    .page{
+      max-width:840px;
+      margin:0 auto;
+      background:var(--page);
+      padding:56px 64px 64px;
+      border-radius:4px;
+      box-shadow:var(--shadow);
+    }
+
+    /* ---------- 页眉 ---------- */
+    header{
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:28px;
+      padding-bottom:22px;
+      border-bottom:2px solid var(--ink);
+    }
+    h1{
+      font-size:32px;
+      font-weight:600;
+      letter-spacing:.06em;
+      line-height:1.2;
+    }
+    .tagline{
+      margin-top:8px;
+      font-size:14px;
+      color:var(--muted);
+      letter-spacing:.01em;
+    }
+    .contact{
+      text-align:right;
+      font-size:13.5px;
+      color:var(--ink-2);
+      flex-shrink:0;
+      padding-top:6px;
+    }
+    .mail{
+      display:inline-flex;
+      align-items:center;
+      gap:6px;
+      cursor:pointer;
+      background:none;border:none;padding:0;
+      font:inherit;color:var(--accent);
+      border-bottom:1px dashed currentColor;
+      word-break:break-all;
+      text-align:right;
+    }
+    .mail:hover{opacity:.72}
+    .copy-hint{
+      display:block;
+      font-size:11.5px;
+      color:var(--muted);
+      margin-top:5px;
+      transition:color .15s;
+    }
+    .copy-hint.ok{color:#2f8f5b;font-weight:600}
+
+    /* ---------- 概述 ---------- */
+    .summary{
+      margin-top:26px;
+      padding:16px 20px;
+      background:var(--accent-soft);
+      border-left:3px solid var(--accent);
+      border-radius:0 3px 3px 0;
+      font-size:14.5px;
+      color:var(--ink-2);
+      line-height:1.75;
+    }
+
+    /* ---------- 章节 ---------- */
+    section{margin-top:34px}
+    h2{
+      font-size:15px;
+      font-weight:700;
+      letter-spacing:.16em;
+      color:var(--accent);
+      padding-bottom:9px;
+      margin-bottom:20px;
+      border-bottom:1px solid var(--rule);
+    }
+
+    .entry{margin-bottom:24px}
+    .entry:last-child{margin-bottom:0}
+
+    .entry-head{
+      display:flex;
+      justify-content:space-between;
+      align-items:baseline;
+      gap:16px;
+      flex-wrap:wrap;
+    }
+    .org{
+      font-size:15.5px;
+      font-weight:600;
+      color:var(--ink);
+    }
+    .org .sep{
+      font-weight:400;
+      color:var(--muted);
+      margin:0 7px;
+    }
+    .org .role{font-weight:500;color:var(--ink-2)}
+    .when{
+      font-size:13px;
+      color:var(--muted);
+      font-variant-numeric:tabular-nums;
+      white-space:nowrap;
+      flex-shrink:0;
+    }
+
+    ul{
+      list-style:none;
+      margin-top:9px;
+    }
+    ul li{
+      position:relative;
+      padding-left:17px;
+      margin-bottom:5px;
+      color:var(--ink-2);
+      font-size:14.5px;
+    }
+    ul li::before{
+      content:"";
+      position:absolute;
+      left:3px;top:.72em;
+      width:4px;height:4px;
+      border-radius:50%;
+      background:var(--muted);
+      opacity:.55;
+    }
+    ul li:last-child{margin-bottom:0}
+
+    .note{
+      margin-top:8px;
+      font-size:13.5px;
+      color:var(--muted);
+    }
+
+    /* 成绩等内联数据 */
+    .stats{
+      display:flex;
+      flex-wrap:wrap;
+      gap:6px 10px;
+      margin-top:9px;
+    }
+    .stat{
+      font-size:13px;
+      padding:3px 10px;
+      background:var(--tag-bg);
+      border-radius:3px;
+      color:var(--ink-2);
+      font-variant-numeric:tabular-nums;
+    }
+    .stat b{font-weight:600;color:var(--ink)}
+
+    /* 技能表 */
+    .skills{margin-top:2px}
+    .skill-row{
+      display:flex;
+      gap:18px;
+      padding:7px 0;
+      border-bottom:1px dashed var(--rule);
+      font-size:14.5px;
+    }
+    .skill-row:last-child{border-bottom:none}
+    .skill-key{
+      flex:0 0 84px;
+      color:var(--muted);
+      font-size:13.5px;
+      padding-top:1px;
+    }
+    .skill-val{color:var(--ink-2);flex:1}
+
+    /* ---------- 页脚 ---------- */
+    footer{
+      margin-top:40px;
+      padding-top:16px;
+      border-top:1px solid var(--rule);
+      font-size:12.5px;
+      color:var(--muted);
+      display:flex;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:wrap;
+    }
+
+    /* ---------- 打印 ---------- */
+    @page{size:A4;margin:13mm 15mm}
+    @media print{
+      :root{
+        --bg:#fff;--page:#fff;--ink:#000;--ink-2:#222;--muted:#666;
+        --rule:#ccc;--accent:#1f4e79;--accent-soft:#f4f7fa;--tag-bg:#f2f2f2;
+      }
+      body{background:#fff;padding:0;font-size:10.5pt}
+      .page{
+        box-shadow:none;padding:0;max-width:none;border-radius:0;
+      }
+      .no-print{display:none !important}
+      h1{font-size:22pt}
+      h2{font-size:11pt;margin-bottom:12px}
+      section{margin-top:20px;break-inside:avoid}
+      .entry{break-inside:avoid;margin-bottom:14px}
+      .summary{break-inside:avoid;margin-top:16px}
+      header{padding-bottom:14px}
+      footer{margin-top:24px}
+      a{color:#000;text-decoration:none}
+    }
+
+    @media (max-width:640px){
+      body{padding:18px 12px 48px}
+      .page{padding:30px 22px 36px}
+      header{flex-direction:column;gap:14px}
+      .contact{text-align:left}
+      .mail{text-align:left}
+      h1{font-size:26px}
+      .skill-row{flex-direction:column;gap:2px}
+      .skill-key{flex:none}
+    }
+  </style>
+  </head>
+  <body>
+  <main class="page">
+
+    <header>
+      <div>
+        <h1>王瀚笠</h1>
+        <p class="tagline">复旦大学 · 金融专业硕士 ｜ 金融 × 电气工程复合背景</p>
+      </div>
+      <div class="contact">
+        <button class="mail" id="mail" type="button" title="点击复制邮箱">
+          <span id="mail-text">加载中…</span>
+        </button>
+        <span class="copy-hint" id="copy-hint">点击复制</span>
+      </div>
+    </header>
+
+    <p class="summary">
+      金融专业硕士在读，本科为电气工程及其自动化。具备券商机构业务实习经历，
+      能独立完成客户需求挖掘与产品匹配；有扎实的数理建模功底，曾获全国电工数学建模竞赛一等奖、
+      美国大学生数学建模竞赛 H 奖，并在中文核心期刊发表论文。另有 1000 小时以上一线教学经验，
+      长期独立开发课程内容，沟通与抗压能力经过持续验证。
+    </p>
+
+    <section>
+      <h2>教育经历</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="org">复旦大学<span class="sep">|</span><span class="role">金融（专业硕士）</span></div>
+          <div class="when">2026.09 – 2028.06</div>
+        </div>
+        <ul>
+          <li>考研初试总分 <b>388</b>（数学三 124、金融学综合 111、英语二 86、思想政治理论 67），复试成绩
+  <b>86.96</b></li>
+          <li>核心课程：货币银行学、国际金融学、投资学、公司金融、金融风险管理</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="org">重庆大学（985）<span class="sep">|</span><span
+  class="role">电气工程及其自动化（工学学士）</span></div>
+          <div class="when">2016.09 – 2020.06</div>
+        </div>
+        <ul>
+          <li>获<b>保研资格</b>；雅思 7.0（阅读 8.5）</li>
+        </ul>
+        <div class="stats">
+          <span class="stat">概率论与数理统计 <b>90</b></span>
+          <span class="stat">高等数学 <b>87</b></span>
+          <span class="stat">线性代数 <b>87</b></span>
+          <span class="stat">数字电子技术 <b>93</b></span>
+          <span class="stat">电路原理 <b>91</b></span>
+          <span class="stat">电磁场 <b>88</b></span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>实习经历</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="org">国信证券 上海分公司<span class="sep">|</span><span class="role">战略客户部 ·
+  机构业务顾问</span></div>
+          <div class="when">2026.07 – 2026.08</div>
+        </div>
+        <ul>
+          <li>挖掘机构客户的潜在投资需求，连接客户端与公司产品端，为客户匹配满足其要求的金融产品</li>
+          <li>拜访建信信托、思睿投资、南京银行、华夏银行、佳期投资等机构，完成建联与项目投资意向交流</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>工作经历</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="org">新东方彼岸（贵阳）教育咨询有限公司<span class="sep">|</span><span
+  class="role">雅思阅读及国际学科物理老师</span></div>
+          <div class="when">2024.09 – 2026.05</div>
+        </div>
+        <ul>
+          <li>累计教学时长超过 <b>1000 小时</b>，覆盖雅思阅读与国际学科物理</li>
+          <li>独立开发教学内容，承担课程设计与讲义编写</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="org">贵阳美语优你可教育培训中心有限公司<span class="sep">|</span><span
+  class="role">少儿英语老师</span></div>
+          <div class="when">2021.06 – 2024.07</div>
+        </div>
+        <ul>
+          <li>负责小学至初中阶段英语教学，独立完成备课、授课、作业批改与学情跟踪</li>
+          <li>与学生及家长保持高效沟通，及时反馈学习情况，并完成续课任务</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>科研与竞赛</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="org">第十二届「中国电机工程学会杯」全国大学生电工数学建模竞赛<span class="sep">|</span><span
+  class="role">一等奖</span></div>
+          <div class="when">2019.05</div>
+        </div>
+        <ul>
+          <li>运用 MATLAB，以 Monte-Carlo 算法对电源规划的投资成本、运行费用及停电损失费用等建模，构建机组扩建方案</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="org">《新型光伏阵列等效串联电阻的计算模型》<span class="sep">|</span><span
+  class="role">中文核心期刊《中国测试》</span></div>
+          <div class="when">2019 (12)</div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="org">《光伏阵列参数测量与故障诊断技术研究》<span class="sep">|</span><span
+  class="role">国家级大学生创新训练项目 · 项目负责人</span></div>
+          <div class="when">2018.06 – 2019.06</div>
+        </div>
+        <ul>
+
+  <li>以<b>「优秀」结题</b>。建立更实用的光伏阵列等效串联电阻模型，通过参数比较方法快速判断光伏阵列是否发生故障</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="org">美国大学生数学建模竞赛<span class="sep">|</span><span class="role">H 奖</span></div>
+          <div class="when">2018.08</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>核心技能</h2>
+      <div class="skills">
+        <div class="skill-row">
+          <div class="skill-key">金融专业</div>
+          <div class="skill-val">公司金融、投资学、估值建模、行业研究框架</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-key">数理量化</div>
+          <div class="skill-val">数学建模、数据分析、风险测算、模型搭建</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-key">编程工具</div>
+          <div class="skill-val">C++、MATLAB，具备算法实现、数据处理与模型仿真能力</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-key">语言能力</div>
+          <div class="skill-val">CET-4 626 ｜ CET-6 562 ｜ 雅思 7.0（阅读 8.5）</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-key">办公工具</div>
+          <div class="skill-val">Word / PPT / Excel</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-key">通用能力</div>
+          <div class="skill-val">严谨细致、逻辑性强、学习能力突出、抗压高效</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>更新于 2026 年 9 月</span>
+      <span class="no-print">按 Ctrl / ⌘ + P 可存为 PDF</span>
+    </footer>
+
+  </main>
+
+  <script>
+  /* 邮箱运行时拼接：静态 HTML 里不含完整地址，普通爬虫抓不到 */
+  (function () {
+    var p = ['2621', '0680', '133', '&#64;', 'm.fudan', '.edu', '.cn'];
+    var addr = p.join('');
+    var el = document.getElementById('mail-text');
+    var btn = document.getElementById('mail');
+    var hint = document.getElementById('copy-hint');
+
+    el.innerHTML = addr;
+    btn.setAttribute('aria-label', '复制邮箱');
+
+    btn.addEventListener('click', function () {
+      var plain = addr.replace('&#64;', '@');
+      function done() {
+        hint.textContent = '已复制到剪贴板';
+        hint.classList.add('ok');
+        setTimeout(function () {
+          hint.textContent = '点击复制';
+          hint.classList.remove('ok');
+        }, 1800);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(plain).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = plain;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {
+          window.prompt('复制邮箱：', plain);
+        }
+        document.body.removeChild(ta);
+      }
+    });
+  })();
+  </script>
+  </body>
+  </html>
